@@ -11,7 +11,9 @@ Kirim, lacak, antar, dan kelola paket dalam satu platform dengan tarif transpara
 
 </div>
 
----
+## Kontribusi Saya
+
+Proyek tim 3 orang, Mata Kuliah Pemrograman Web, UNNES, 2026. Peran saya: perancangan konsep dan user flow, penyusunan spesifikasi antarmuka (halaman publik dan dashboard, mode terang/gelap), serta pengujian dan review revisi fitur (alur pesanan, pelacakan peta, modul karier). Kode diimplementasikan dengan bantuan AI coding tool oleh rekan tim `@fredo-sketch`, yang juga mengerjakan skema database, worker notifikasi, dan deployment. Repo ini adalah fork dari `fredo-sketch/phelya-express`.
 
 ## Daftar isi
 
